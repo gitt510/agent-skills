@@ -31,7 +31,7 @@
 
 | Skill | Runtime requirement |
 | --- | --- |
-| `create-issue`, `create-pr`, `create-repo` | Authenticated `gh` |
+| `open-issue`, `open-pr`, `create-repo` | Authenticated `gh` |
 | `oss-bus-factor` | Authenticated `gh`, `jq`, network access |
 | `dads` | Authenticated `gh`, network access |
 | `mouse-doctor` | LinearMouse or Karabiner-Elements |

@@ -1,9 +1,9 @@
 ---
-name: create-issue
+name: open-issue
 description: File a new GitHub issue with gh issue create. Use when opening an issue on a repository.
 ---
 
-# Create Issue
+# Open Issue
 
 ## Steps
 
