@@ -1,9 +1,9 @@
 ---
-name: create-pr
+name: open-pr
 description: Commit the current local changes, push them, and open a pull request without merging. Use when shipping local work as a PR.
 ---
 
-# Create PR
+# Open PR
 
 Take whatever is in the working tree right now and turn it into an open pull
 request: figure out what should go in, commit it, push the branch, and open the
