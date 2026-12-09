@@ -35,6 +35,7 @@
 | `oss-bus-factor` | Authenticated `gh`, `jq`, network access |
 | `mouse-doctor` | LinearMouse or Karabiner-Elements |
 | `tmux` | `tmux`, an existing tmux session |
+| `c4-container-diagram` | draw.io desktop app with its CLI |
 
 ## Development
 
