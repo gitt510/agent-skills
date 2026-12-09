@@ -33,7 +33,6 @@
 | --- | --- |
 | `create-issue`, `create-pr`, `create-repo` | Authenticated `gh` |
 | `oss-bus-factor` | Authenticated `gh`, `jq`, network access |
-| `dads` | Authenticated `gh`, network access |
 | `mouse-doctor` | LinearMouse or Karabiner-Elements |
 | `tmux` | `tmux`, an existing tmux session |
 
@@ -59,5 +58,3 @@ git ls-files -z '*.py' | xargs -0 -n1 python3 -m py_compile
 ## License
 
 - Repository content is available under the [MIT License](LICENSE)
-- `skills/ponytail-review` retains the upstream copyright and MIT terms in its [nested license](skills/ponytail-review/LICENSE)
-- `skills/dads/references` bundles Digital Agency Design System files under their own terms, recorded in its [notice](skills/dads/references/NOTICE.md)
