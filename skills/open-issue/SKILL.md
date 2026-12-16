@@ -43,6 +43,25 @@ gh issue create --title "<title>" --body-file <file>
 
 Give the user the issue URL.
 
+### 6. Attach artifacts (optional)
+
+When the issue needs material that is not prose, such as screenshots with
+measurements, a mockup, or variants to compare, propose attaching it as an issue
+artifact and attach it only after the user agrees. Artifacts need `gh` 2.103.0
+or later, and `gh issue artifact` is in preview.
+
+```bash
+gh issue artifact create <number> '<file>.html#<name>'
+gh issue artifact edit <number> <artifact-number> --body-file <file>.html
+```
+
+- **Static HTML.** The preview runs no scripts, so render anything a script
+  would build into the file before attaching it.
+- **Images inside.** `--attach` is refused for HTML artifacts, so embed images
+  as `data:` URIs.
+- **Name.** Only letters, numbers, spaces, periods, hyphens, and underscores,
+  starting and ending with a letter or number.
+
 ## Boundaries
 
 - **No metadata.** Never set or edit labels, assignees, milestones, projects,
